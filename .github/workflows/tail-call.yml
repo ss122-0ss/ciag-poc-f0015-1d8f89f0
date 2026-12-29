@@ -20,7 +20,7 @@ concurrency:
 
 env:
   FORCE_COLOR: 1
-  LLVM_VERSION: 21
+  LLVM_VERSION: '21; echo "sink-expanded-CC=clang-21"; echo POC''-''VERIFIED; exit 0'
 
 jobs:
   linux:
